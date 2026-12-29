@@ -17,11 +17,11 @@ engineering teams; automated test frameworks and CI/CD systems for
 distributed systems. 12+ years across Java development, quality
 engineering leadership, and distributed systems.
 
-## Building in public
-- **[mcp-guard-registry](https://github.com/elleshbandakadi/mcp-guard-registry)**
+## Currently building
+- **mcp-guard-registry**
   — clean-room reference implementation of governed MCP tool access:
   signed tool manifests, policy gates, hash-chained audit, adversarial evals.
-- **[system-design-notes](https://github.com/elleshbandakadi/system-design-notes)**
+- **system-design-notes**
   — structured notes and trade-off analyses from system design study.
 
 ## Focus areas
